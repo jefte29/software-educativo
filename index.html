@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío Matemático para Niños 🧠</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contenedor-principal">
+        <h1>Desafío matemático 🚀</h1>
+
+        <section id="inicio-juego" class="pantalla">
+            <p>¡Bienvenido/a a la aventura de los números!</p>
+            <form action="" id="formulario-nombre">
+                <label for="nombre-jugador">¿Cuál es tu nombre?</label>
+                <input type="text" id="nombre-jugador" placeholder="Escribe tu nombre aquí" required>
+                <button type="submit" class="boton-grande">¡Comenzar Desafío!</button>
+            </form>
+        </section>
+
+        <section id="area-juego" class="pantalla oculta">
+            <p id="saludo-jugador">Hola, **[Nombre del Jugador]** 👋</p>
+            <div class="marcador-y-progreso">
+                <div class="marcador">Puntaje: <span id="puntaje-actual">0</span></div>
+                <div class="progreso">Recompensas: <span id="recompensas-visuales"></span></div>
+            </div>
+
+            <hr>
+
+            <div class="zona-pregunta">
+                <p class="operacion" id="pregunta-operacion">5 + 3 = ?</p>
+                <input type="number" id="respuesta-nino" placeholder="Escribe tu respuesta" required>
+                <button id="boton-comprobar" class="boton-grande">Comprobar ✅</button>
+            </div>
+
+            <p id="mensaje-feedback" class="feedback-mensaje">¡A resolver!</p>
+            
+        </section>
+        <section id="fin-juego" class="pantalla oculta">
+            <h2 id="mensaje-final">¡Felicidades [nombre]! Has completado el Desafío.</h2>
+            <button id="boton-reiniciar" class="boton-grande">Jugar de Nuevo 🔁</button>
+            <button id="boton-continuar" class="boton-grande">Seguir Practicando 💪</button>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+    <footer>
+        <p>Juego educativo — Hecho con ❤️</p>
+    </footer>
+</body>
+</html>
