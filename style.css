@@ -1,0 +1,233 @@
+:root {
+    /* Paleta de Colores Amigable */
+    --color-fondo: #f0f8ff; /* Azul cielo muy claro */
+    --color-primario: #4caf50; /* Verde brillante (Para botones principales) */
+    --color-secundario: #ff9800; /* Naranja (Para acentos) */
+    --color-alerta: #e91e63; /* Rosa o Rojo (Para feedback negativo) */
+    --color-texto: #333333; /* Gris oscuro para fácil lectura */
+    --color-sombra: rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* Fuente moderna y legible */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--color-fondo);
+    /* Configuramos body como contenedor Flexbox vertical */
+    display: flex;
+    flex-direction: column; /* Apila los elementos verticalmente */
+    align-items: center;
+    /* Asegura que el body ocupe TODA la altura de la ventana */
+    min-height: 100vh; 
+    padding: 0; /* Quitamos el padding global para que el footer pueda tocar el borde */
+}
+
+
+/* 2. CONTENEDOR PRINCIPAL Y TIPOGRAFÍA */
+
+.contenedor-principal {
+    background-color: white;
+    border-radius: 20px; /* Bordes redondeados modernos */
+    box-shadow: 0 10px 30px var(--color-sombra); /* Sombra suave y elevada */
+    padding: 30px;
+    width: 100%;
+    max-width: 450px; /* Tamaño ideal para una app simple */
+    text-align: center;
+}
+
+h1 {
+    color: var(--color-primario);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+p, label {
+    color: var(--color-texto);
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+
+/* 3. ELEMENTOS DE FORMULARIO (INPUTS) */
+
+input[type="text"], 
+input[type="number"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 3px solid #ddd;
+    border-radius: 10px;
+    font-size: 1.3em;
+    text-align: center;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: var(--color-secundario); /* Resaltar al enfocar */
+    outline: none;
+}
+
+/* 4. BOTONES GRANDES Y AMIGABLES */
+.boton-grande {
+    display: block; /* Ocupa todo el ancho */
+    width: 100%;
+    padding: 15px 25px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--color-primario);
+    color: white;
+    font-size: 1.3em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s, box-shadow 0.3s;
+    box-shadow: 0 4px 0 0 #388e3c; /* Efecto 3D de botón presionado */
+}
+
+.boton-grande:hover {
+    background-color: #5cb85c; /* Tono más claro al pasar el mouse */
+}
+
+.boton-grande:active {
+    transform: translateY(4px); /* Simula el click */
+    box-shadow: 0 0 0 0 #388e3c;
+}
+
+/* Estilo específico para botón de Comprobar si es necesario destacarlo */
+#boton-comprobar {
+    background-color: var(--color-secundario);
+    box-shadow: 0 4px 0 0 #e68a00;
+}
+
+#boton-comprobar:hover {
+    background-color: #ffaa33;
+}
+
+/* 5. DISEÑO DEL JUEGO */
+.pantalla {
+    padding: 10px 0;
+}
+
+.oculta {
+    display: none; /* Clase clave para JS */
+}
+
+/* Marcador y Recompensas */
+
+.marcador-y-progreso {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Pregunta (Operación) */
+
+.zona-pregunta {
+    background-color: #fff3e0; /* Fondo que destaque la pregunta */
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+
+.operacion {
+    font-size: 3em; /* ¡Muy grande para que los niños lo vean! */
+    font-weight: 800;
+    color: #00796b; /* Un color fuerte para los números */
+    margin-bottom: 15px;
+}
+/* Mensaje de Feedback */
+.feedback-mensaje {
+    font-size: 1.5em;
+    font-weight: bold;
+    min-height: 30px; /* Para evitar saltos de diseño */
+}
+
+/* Estilos para mensajes de éxito y error (se aplican con JS) */
+.feedback-exito {
+    color: var(--color-primario);
+}
+
+.feedback-error {
+    color: var(--color-alerta);
+}
+
+/* 6. ESTILOS DEL FOOTER MODERNO */
+
+#footer-moderno {
+    width: 100%;
+    margin-top: 40px; 
+    padding: 30px 0; /* Más padding para que se vea más robusto */
+    background-color: #2c3e50; /* Azul petróleo oscuro y elegante */
+    color: #ecf0f1; /* Texto blanco suave */
+    text-align: center;
+    border-top: 4px solid var(--color-primario); /* Línea de acento moderna */
+}
+
+.footer-contenido {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-mensaje {
+    font-size: 1.2em;
+    font-weight: 400;
+    margin-bottom: 25px;
+    color: #9b59b6; /* Un color de acento púrpura para destacar el mensaje */
+}
+
+.footer-enlaces {
+    display: flex;
+    justify-content: center;
+    gap: 30px; 
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.social-icon {
+    display: flex; /* Permite alinear el ícono y el texto */
+    align-items: center;
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 1em;
+    padding: 10px 15px;
+    border-radius: 8px; /* Bordes redondeados sutiles */
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+    /* Efecto moderno de tarjeta */
+    background-color: #34495e; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+.social-icon:hover {
+    background-color: var(--color-secundario); /* Cambia a naranja al pasar el mouse */
+    color: #2c3e50;
+    transform: translateY(-3px); /* Pequeño levantamiento (Hover Effect) */
+}
+/* Estilo para las imágenes PNG de los íconos */
+.icon-img {
+    width: 24px; /* Tamaño adecuado para un ícono */
+    height: 24px;
+    margin-right: 10px;
+    /* Efecto moderno de suavizado para las imágenes */
+    filter: grayscale(0%);
+    transition: filter 0.3s;
+}
+
+.social-icon:hover .icon-img {
+    filter: grayscale(0%) saturate(1.5); /* Acentúa el color si el ícono es colorido */
+}
+
+.footer-copyright {
+    font-size: 0.9em;
+    color: #bdc3c7;
+    margin-top: 15px;
+}
