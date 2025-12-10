@@ -1,0 +1,46 @@
+/* Marcador y Recompensas */
+.marcador-y-progreso {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.marcador, .progreso {
+    padding: 8px 15px;
+    border-radius: 10px;
+    background-color: #e8f5e9;
+    color: var(--color-texto);
+    flex-grow: 1;
+    margin: 0 5px;
+}
+
+/* Pregunta (Operación) */
+.zona-pregunta {
+    background-color: #fff3e0;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.operacion {
+    font-size: 3em;
+    font-weight: 800;
+    color: #00796b;
+    margin-bottom: 15px;
+}
+
+/* Mensaje de Feedback */
+.feedback-mensaje {
+    font-size: 1.5em;
+    font-weight: bold;
+    min-height: 30px;
+}
+
+.feedback-exito {
+    color: var(--color-primario);
+}
+
+.feedback-error {
+    color: var(--color-alerta);
+}

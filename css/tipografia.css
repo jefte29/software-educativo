@@ -1,0 +1,12 @@
+h1 {
+    color: var(--color-primario);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+p, label {
+    color: var(--color-texto);
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}

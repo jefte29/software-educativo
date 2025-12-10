@@ -1,0 +1,19 @@
+.contenedor-principal {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--color-sombra); /*definee dinámicamente un color de sombra con la variable sombra*/
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    margin: 40px auto;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.pantalla {
+    padding: 10px 0;
+}
+
+.oculta {
+    display: none;
+}

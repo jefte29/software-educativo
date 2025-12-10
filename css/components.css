@@ -1,0 +1,57 @@
+/* INPUTS */
+input[type="text"], 
+input[type="number"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 3px solid #ddd;
+    border-radius: 10px;
+    font-size: 1.3em;
+    text-align: center;
+    transition: border-color 0.3s;
+}
+
+input:focus { /*Permite cambiar la apariencia de un input cuando el cursor está dentro de él o el teclado lo ha seleccionado*/
+    border-color: var(--color-secundario);
+    outline: none;
+}
+
+/* BOTONES */
+.boton-grande {
+    display: block;
+    width: 100%;
+    padding: 15px 25px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--color-primario);
+    color: white;
+    font-size: 1.3em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s, box-shadow 0.3s;
+    box-shadow: 0 4px 0 0 #388e3c;
+}
+
+.boton-grande:hover {
+    background-color: #5cb85c;
+}
+
+.boton-grande:active {
+    transform: translateY(4px);
+    box-shadow: 0 0 0 0 #388e3c;
+}
+
+/* Botón específico de comprobar */
+#boton-comprobar {
+    background-color: var(--color-secundario);
+    box-shadow: 0 4px 0 0 #e68a00;
+}
+
+#boton-comprobar:hover {
+    background-color: #ffaa33;
+}
+
+#boton-comprobar:active {
+    box-shadow: 0 0 0 0 #e68a00;
+}
